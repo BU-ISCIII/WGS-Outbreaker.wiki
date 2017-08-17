@@ -4,9 +4,10 @@ While you should follow the code style that's already there for files that you'r
 
 ### Indentation
 
-Indent 2 spaces. No tabs.
+Indent with tabs.
 
-Use blank lines between blocks to improve readability. Indentation is two spaces. Whatever you do, don't use tabs. For existing files, stay faithful to the existing indentation.
+Use blank lines between blocks to improve readability. 
+For existing files, stay faithful to the existing indentation.
 
 ### Line Length and Long Strings
 
