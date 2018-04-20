@@ -1,0 +1,1 @@
+You can find a example config.file in our repository. With this file all parameters needed for running our pipeline are set. The file is self-explained and is well commented for fill all the variables using your own paths and configuration parameters.
