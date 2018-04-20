@@ -1,5 +1,3 @@
-# Analysis result structure
-
 - Alignment: bam files
 - logs: logs of all the steps run.
 - QC: quality control and preprocessing files.
